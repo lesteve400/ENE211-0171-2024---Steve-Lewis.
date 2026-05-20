@@ -1,0 +1,9 @@
+Bookingid|AppointmentDates|CustomerName|ContactNo|Make_of_the_car|Model_of_the_car|MechanicName|status_of_the_car|total_cost_of_repair
+8976476827|04/06/26 |Michael|8976476827|Hyundai|i20|Rahul|completed|4000
+2226300800|06/06/26 |Mutiso|2226300800|Suzuki|Baleno|Kate|completed|2500
+7404505428|07/06/26 |Mwirigi|7404505428|Skoda|Fabia|Samuel|Pending|0
+9967251990|09/06/26 |Omollo|9967251990|Bmw|320d|Tony|Pending|0
+8899222546|10/06/26 |Hemant|8899222546|Audi|Q5|Lamine|Pending|0
+6879584223|11/06/26 |Leila|6879584223|Jeep|Compass|Jimmy|Pending|0
+7778887891|11/06/26 |Leila|6879584223|Jeep|Compass|Jimmy|Pending|0
+8855844967|17/06/26|santosh|8855844967|volvo|v10|Dhiraj|pending|0

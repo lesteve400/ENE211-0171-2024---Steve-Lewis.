@@ -1,0 +1,10 @@
+EmpId,EmpName,Birthdate,Joining date,Bloodgrp,Contactno,EmailId,Department
+7054289999,Jimmy,11/04/1996,01/01/2020,ab+,7054289999,jimmy@gmail.com,Mechanic
+8452936224,Rahul,21/05/1990,01/02/2021,a+,8452936224,rahul@gmail.com,Mechanic
+7458963258,Kate,25/01/1978,01/01/2022,b+,7458963258,Kate@gmail.com,Mechanic
+4589632223,Samuel,19/06/1968,01/01/2020,o+,4589632223,samuel@gmail.com,Mechanic
+9892085897,Gregory,12/02/1994,01/01/2015,A-,9892085897,gregory@gmail.com,Mechanic
+9964567199,Tony,13/07/1958,01/01/2026,o-,9964567199,tony@gmail.com,Admin
+9933445522,Lamine,14/08/1999,01/01/2025,ab+,9933445522,lamine@gmail.com,Finance
+8877559996,Mehmood,20/03/1955,01/01/2023,b-,8877559996,mehmood@gmail.com,Admin
+5566223344,Layla,22/09/1991,01/01/2023,a+,5566223344,layla@gmail.com,Finance
